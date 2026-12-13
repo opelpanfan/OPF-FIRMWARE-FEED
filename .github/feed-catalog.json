@@ -30,6 +30,12 @@
             "OPF_T2CAN"
           ]
         },
+        "OPF_T2CANFD": {
+          "filename": "OPF_T2CANFD.bin",
+          "envs": [
+            "OPF_T2CANFD"
+          ]
+        },
         "OPF_ATOM_S3": {
           "filename": "OPF_ATOM_S3.bin",
           "envs": [
