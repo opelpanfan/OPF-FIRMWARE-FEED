@@ -157,7 +157,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.4`
 
-- Date: unknown
+- Date: 2026-12-13
 - Source commit: `822ce51647142b1b43d0c98727b57733d6f5fe09` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3R.bin` (2003104 bytes, 1.91 MiB)

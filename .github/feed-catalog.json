@@ -24,6 +24,13 @@
           ],
           "required": true
         },
+        "OPF_WS_DC": {
+          "filename": "OPF_WS_DC.bin",
+          "envs": [
+            "opf-ws-dc",
+            "OPF_WS_DC"
+          ]
+        },
         "OPF_T2CAN": {
           "filename": "OPF_T2CAN.bin",
           "envs": [
