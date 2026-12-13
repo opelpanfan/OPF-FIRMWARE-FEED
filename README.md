@@ -89,7 +89,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-12-13
+- Date: 2026-11-24
 - Source commit: `e4fd3b3104efc6d39a3f68da094aa294cdb77ba7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1865776 bytes, 1.78 MiB)
@@ -123,7 +123,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.3`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `ad85bc927744fef95da325e78eb8060a79ca1aa7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1875152 bytes, 1.79 MiB)
@@ -229,7 +229,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.2`
 
-- Date: 2026-12-13
+- Date: 2026-11-20
 - Source commit: `a1cc2bb58d02bcd9a44bedc896484b6c4d62971f` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (2028112 bytes, 1.93 MiB)
@@ -255,7 +255,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.3`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `2cbc83552b50fbfb2e024ce80c820ace77ee4acc` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (1930192 bytes, 1.84 MiB)
@@ -281,7 +281,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `latest`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `2cbc83552b50fbfb2e024ce80c820ace77ee4acc` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (1930192 bytes, 1.84 MiB)
@@ -311,7 +311,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.1`
 
-- Date: 2026-12-13
+- Date: 2026-11-24
 - Source commit: `f8e1f424e00651a51f0815848465564cd467502d` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (69836 bytes, 68.2 KiB)
@@ -326,7 +326,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.2`
 
-- Date: 2026-12-13
+- Date: 2026-11-24
 - Source commit: `1196aeefe2a98952b070a90ab3c41ca8371eb9ea` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70356 bytes, 68.7 KiB)
@@ -341,7 +341,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.3`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -356,7 +356,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `latest`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -375,7 +375,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `v0.0.3`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -389,7 +389,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `latest`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -413,7 +413,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.2`
 
-- Date: 2026-12-13
+- Date: 2026-11-24
 - Source commit: `a61c1576602429fbd1e55fe00e583cef53ea4864` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (53819944 bytes, 51.33 MiB)
@@ -428,7 +428,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.3`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `6a925e2494777bb4e1a40eb6c3d8f2790873a812` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -443,7 +443,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `latest`
 
-- Date: 2026-12-13
+- Date: 2026-11-27
 - Source commit: `503cdeb885e115b0ddccaa1443fd6fa3585233cf` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -471,7 +471,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-12-13
+- Date: 2026-11-26
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)
@@ -486,7 +486,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.1.16`
 
-- Date: 2026-12-13
+- Date: 2026-11-24
 - Source commit: `945821e7a897883c6dadda80adae347ebf344605` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (1579 bytes, 1.5 KiB)
@@ -501,7 +501,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `latest`
 
-- Date: 2026-12-13
+- Date: 2026-11-26
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)
