@@ -13,18 +13,18 @@
     "OPF_WS_DASH": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin"
   },
   "sha256": {
-    "OPF_ATOM_S3R": "d7780f6cc6c9a2319846f51a3cc9c21eb22626c8d0de9efcd4f0e90902ae2668",
-    "OPF_T2CAN": "76b73eeadd9ec986516c9f5e6f8107e660c5a744cd35d9cad494b369aaa84989",
-    "OPF_T2CANFD": "b03a70d8851b1495e6cd30aac73a7cd07457cd3f42bdd4522bac93a5a0189198",
-    "OPF_WS": "7af3204df15b0beebb5ac093269abf2f733db8dda324450f55b6a4a8c911bf60",
-    "OPF_WS_DASH": "44633fa5f4a8751972887ff2dd6b0e2b5214ac766215c4dfbbf26a840a333d7d"
+    "OPF_ATOM_S3R": "fa5f6731cf25a9b849fbaefdc896bbbc433b0f3710b0b19f143b9aec5df44040",
+    "OPF_T2CAN": "d6df778bc65b534e7a279f6ab5dc996b57780c2e8671b4b8e2527158d952206b",
+    "OPF_T2CANFD": "ec73d8813acd3d7dac06d17b9459a58c2ea3b94915b7f8c4635a30bfdbbea105",
+    "OPF_WS": "2acf426d7e367cc798156289ff802f6da06095fc70b5c2e0bdf7354becdd8305",
+    "OPF_WS_DASH": "f2ca34bf60cd62fdbf3b11cdac6ec3e3a338f70ca2ed44954804710c8a5b7e27"
   },
   "artifacts": [
     {
       "board": "OPF_ATOM_S3R",
       "filename": "OPF_ATOM_S3R.bin",
-      "sha256": "d7780f6cc6c9a2319846f51a3cc9c21eb22626c8d0de9efcd4f0e90902ae2668",
-      "size": 2003104,
+      "sha256": "fa5f6731cf25a9b849fbaefdc896bbbc433b0f3710b0b19f143b9aec5df44040",
+      "size": 2026304,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_ATOM_S3R.bin",
       "source_filename": "OPF_ATOM_S3R.bin",
       "install": {
@@ -51,8 +51,8 @@
     {
       "board": "OPF_T2CAN",
       "filename": "OPF_T2CAN.bin",
-      "sha256": "76b73eeadd9ec986516c9f5e6f8107e660c5a744cd35d9cad494b369aaa84989",
-      "size": 1848848,
+      "sha256": "d6df778bc65b534e7a279f6ab5dc996b57780c2e8671b4b8e2527158d952206b",
+      "size": 1871984,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CAN.bin",
       "source_filename": "OPF_T2CAN.bin",
       "install": {
@@ -79,8 +79,8 @@
     {
       "board": "OPF_T2CANFD",
       "filename": "OPF_T2CANFD.bin",
-      "sha256": "b03a70d8851b1495e6cd30aac73a7cd07457cd3f42bdd4522bac93a5a0189198",
-      "size": 1848816,
+      "sha256": "ec73d8813acd3d7dac06d17b9459a58c2ea3b94915b7f8c4635a30bfdbbea105",
+      "size": 1871968,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CANFD.bin",
       "source_filename": "OPF_T2CANFD.bin",
       "install": {
@@ -107,8 +107,8 @@
     {
       "board": "OPF_WS",
       "filename": "OPF_WS.bin",
-      "sha256": "7af3204df15b0beebb5ac093269abf2f733db8dda324450f55b6a4a8c911bf60",
-      "size": 1848880,
+      "sha256": "2acf426d7e367cc798156289ff802f6da06095fc70b5c2e0bdf7354becdd8305",
+      "size": 1872016,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS.bin",
       "source_filename": "OPF_WS.bin",
       "install": {
@@ -135,8 +135,8 @@
     {
       "board": "OPF_WS_DASH",
       "filename": "OPF_WS_DASH.bin",
-      "sha256": "44633fa5f4a8751972887ff2dd6b0e2b5214ac766215c4dfbbf26a840a333d7d",
-      "size": 2541680,
+      "sha256": "f2ca34bf60cd62fdbf3b11cdac6ec3e3a338f70ca2ed44954804710c8a5b7e27",
+      "size": 2564528,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin",
       "source_filename": "OPF_WS_DASH.bin",
       "install": {
@@ -165,12 +165,14 @@
     "kind": "workflow_run",
     "repository": "opelpanfan/OPF-STORAGE-DASH",
     "ref": "master-grok",
-    "sha": "822ce51647142b1b43d0c98727b57733d6f5fe09",
+    "sha": "e7a87b69adc2c95a0de3662769fe2a488fe24159",
     "tag": "v0.0.4",
-    "run_id": 49090613162,
+    "run_id": 49991765485,
     "workflow": "build-and-push-feed.yml",
-    "fw_build": "822ce51"
+    "fw_build": "e7a87b6",
+    "fw_version": "0.0.4+VC200",
+    "version_code": 200
   },
-  "release_notes": "# BMS v0.0.4 (0.0.4+VC193)\n\n- One firmware for every board: all envs build the same features and differ only in board hardware. PSRAM stacks and memory management are unified across the PSRAM envs.\n- Web UI: Dashboard / Settings / Status, a Network page (WiFi, MQTT, SoftAP, Advanced), On/Off selects for boolean settings, English only.\n- Dashboard: live battery panels (MEB / BMW / PSA Stock) and CAN protocol / DID panels below the cell breakdown.\n- Batteries: Battery family + Pack capacity selector. PSA V1 75 kWh readiness. PSA V1 modules shown as 18 x 6S (50 kWh) or 27 x 4S (75 kWh), and the LCD dash module max/min temperature reads each module's probes. BMW SE16 (iX3) 94S preset, Gen5 detects 88S. PSA3: 0x334 14-bit cells, 0x583 80..108S, 0x373 CAN current.\n- SoC and limits: the cell voltage/SoC map is removed (SoC source 1 is linear from cell min/max). Data source selectors for SoC, current and pack V. Soft-start, taper, low-SoC protection and soft-stop settings are removed (fixed 2 A / 5 s / 15 s soft-stop).\n- Settings: stored only in NVS. The device reboots only after every value is written to NVS and read back, and the Auto-restart checkbox defaults to off. Boot prunes legacy NVS namespaces and old BLE PIN/auth keys.\n- Network: low-heap MQTTS (built-in root CA, bounded TLS timeouts), opt-in low-heap WireGuard tunnel, Hide SSID option, USB serial setup wizard (type `setup` or `wizard`).\n- RS485: master-slave bus at 115200, starts on boards without CAN2, relays slave settings, reads Modbus exception replies. The whole bank goes to 0 A when any external slave is lost.\n- Stability: fixes two internal heap leaks when the secondary SPI CAN restarts on a silent bus (the ISR handler task, ~1.5 KB/min, and the ACAN2517 callback array, ~22 B/min). The stack monitor covers more tasks. /diag shows NVS stats and import diagnostics. Restores the LittleFS reboot log. Larger OTA app partitions on 16 MB boards (NVS kept). Pack min/max temperature counts sub-zero probes.\n- Catalog: adds the OPF_T2CANFD image (LilyGO T-2CAN FD) next to OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH. Same features as every other board; only the board hardware differs.\n",
+  "release_notes": "# BMS v0.0.4 (0.0.4+VC200)\n\nFirmware **0.0.4+VC200** (`e7a87b6`, `version_code` 200). Tag `v0.0.4` on `master-grok`, published 17 Dec 2026 (Europe/Vilnius); the earlier v0.0.4 was 0.0.4+VC193 (`822ce51`). VC200 verified on the live .158 pack.\n\n## VC200\n\n- Status page \"Why this decision\" graph: manual **Close contactors**, **Open contactors** and **Release / Auto** buttons. They use the existing manual contactor open/close path (same as the web `/contactors/open|close` routes, MQTT `cmd/contactor`, dash CAN and BLE) for GPIO, I2C and CAN contactor control. Every action asks for confirmation. Release / Auto appears while a manual hold is active and returns to automatic control.\n- New `POST /contactors/release?confirm=1`. `/diag` `decision.contactor` adds `ctc_type`, `manual_ok`, `manual_override` and `delayed_open`.\n- Safety unchanged: a web close is refused while a chemistry, temperature, comms-loss or min-cell failsafe is active; open/close are refused during OTA. No MQTT, BLE, settings or enum changes.\n\n## VC194-VC199\n\n- VC194: PSA V1 0x125 invalid-sentinel guards (SoC 0x3FE, voltage 0x1FE)\n- VC195: PSA CMP 0x205 state/fault/charging-status and 0x5B5 preheating bit shifts\n- VC196: MEB 104S pack detection, 312 V floor instead of the 108S 324 V fallback\n- VC197: web Setup Wizard for virgin devices and WebUI usability polish\n- VC198: Dashboard message bar (health strip) removed; PSA V2 cells >= 4096 mV (14-bit 0x334 overlay beside the frozen 12-bit decode)\n- VC199: `/diag` decision block and WebUI \"Why this decision\" panel\n",
   "release_notes_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/RELEASE_NOTES.md"
 }
