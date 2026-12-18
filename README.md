@@ -89,7 +89,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-18
 - Source commit: `e4fd3b3104efc6d39a3f68da094aa294cdb77ba7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1865776 bytes, 1.78 MiB)
@@ -123,7 +123,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `ad85bc927744fef95da325e78eb8060a79ca1aa7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1875152 bytes, 1.79 MiB)
@@ -221,7 +221,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.2`
 
-- Date: 2026-11-20
+- Date: 2026-12-18
 - Source commit: `a1cc2bb58d02bcd9a44bedc896484b6c4d62971f` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (2028112 bytes, 1.93 MiB)
@@ -247,7 +247,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `2cbc83552b50fbfb2e024ce80c820ace77ee4acc` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (1930192 bytes, 1.84 MiB)
@@ -271,31 +271,57 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
   - v0.0.3 moves all device settings to BLE (`cfg_schema` / `cfg_get` / `cfg_set`), leaves the web UI as a dashboard plus a read-only Status page, removes inverter auto-detect, hardens the firmware for 24/7 operation, adds BLE PIN pairing and a crash summary, and lists Sungrow…
   - **VC35:** web settings editors removed. Inverter and LoRa tabs are gone and Status-page actions (RS-485 tests, restarts, factory reset, SoftAP open/close, telemetry resume, smartmeter capture) move to BLE (`reboot`, `mqtt_restart`, `factory_reset`, `ap_open` / `ap_close`,…
 
-#### `latest`
+#### `v0.0.4`
 
-- Date: 2026-11-27
-- Source commit: `2cbc83552b50fbfb2e024ce80c820ace77ee4acc` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Date: unknown
+- Source commit: `cd8be5b4f49777de8879bff2ac2bd3c5f164d9a0` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
-  - `ATOM_S3.bin` (1930192 bytes, 1.84 MiB)
+  - `ATOM_S3.bin` (1576672 bytes, 1.50 MiB)
   - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ATOM_S3_R.bin` (1930192 bytes, 1.84 MiB)
+  - `ATOM_S3_R.bin` (1894160 bytes, 1.81 MiB)
   - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ESP32.bin` (1394672 bytes, 1.33 MiB)
+  - `ESP32.bin` (1599360 bytes, 1.53 MiB)
   - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
   - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (6491 bytes, 6.3 KiB)
+  - `RELEASE_NOTES.md` (91172 bytes, 89.0 KiB)
   - `SHA256SUMS` (1032 bytes, 1.0 KiB)
-  - `index.json` (10740 bytes, 10.5 KiB)
+  - `index.json` (95779 bytes, 93.5 KiB)
 - Full-install files: `ATOM_S3` yes, `ATOM_S3_R` yes, `ESP32` yes
 - Summary:
-  - Firmware **0.0.3+VC52** (`2cbc835`, `version_code` 52). Tag `v0.0.3` on `master-grok`, retagged 27 Nov 2026 (Europe/Vilnius); earlier v0.0.3 tags were 0.0.3+VC51 (`4ddda59`), 0.0.3+VC48 (`8af90a2`), 0.0.3+VC47 (`12551a4`) and 0.0.3+VC43 (`ad9dc39`).
-  - v0.0.3 moves all device settings to BLE (`cfg_schema` / `cfg_get` / `cfg_set`), leaves the web UI as a dashboard plus a read-only Status page, removes inverter auto-detect, hardens the firmware for 24/7 operation, adds BLE PIN pairing and a crash summary, and lists Sungrow…
-  - **VC35:** web settings editors removed. Inverter and LoRa tabs are gone and Status-page actions (RS-485 tests, restarts, factory reset, SoftAP open/close, telemetry resume, smartmeter capture) move to BLE (`reboot`, `mqtt_restart`, `factory_reset`, `ap_open` / `ap_close`,…
+  - **VC146 (v0.0.4):** Upgrade HTTP stack to `esp32async/ESPAsyncWebServer@3.12.1` + `esp32async/AsyncTCP@3.6.1` (fixes connect-and-close burst panic; updates `patch_asyncweb_inflight.py` and `ElegantOTAPro` dependency owner, ignores non-ESP32 transitive deps). Enable…
+  - **VC145:** Web UI Status tab humanized. A health summary at the top (Healthy / Warning / Problem) lists what needs attention in plain English, using the same rules as the header warning badge plus the VC144 checks (task stack low/tight, last watchdog restart and the stalled…
+  - **VC144:** Stability hardening from the VC143 soak (.110 / .247 TASK_WDT, .110 VC137 `/diag` crash). (1) Task-watchdog culprit: every `esp_task_wdt_reset/add/delete` is linker-wrapped and stamps the task's last feed; the IDF `esp_task_wdt_isr_user_handler` hook writes the…
+
+#### `latest`
+
+- Date: 2026-12-18
+- Source commit: `cd8be5b4f49777de8879bff2ac2bd3c5f164d9a0` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Files:
+  - `ATOM_S3.bin` (1576672 bytes, 1.50 MiB)
+  - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `ATOM_S3_R.bin` (1894160 bytes, 1.81 MiB)
+  - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `ESP32.bin` (1599360 bytes, 1.53 MiB)
+  - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
+  - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `RELEASE_NOTES.md` (91172 bytes, 89.0 KiB)
+  - `SHA256SUMS` (1032 bytes, 1.0 KiB)
+  - `index.json` (95778 bytes, 93.5 KiB)
+- Full-install files: `ATOM_S3` yes, `ATOM_S3_R` yes, `ESP32` yes
+- Summary:
+  - **VC146 (v0.0.4):** Upgrade HTTP stack to `esp32async/ESPAsyncWebServer@3.12.1` + `esp32async/AsyncTCP@3.6.1` (fixes connect-and-close burst panic; updates `patch_asyncweb_inflight.py` and `ElegantOTAPro` dependency owner, ignores non-ESP32 transitive deps). Enable…
+  - **VC145:** Web UI Status tab humanized. A health summary at the top (Healthy / Warning / Problem) lists what needs attention in plain English, using the same rules as the header warning badge plus the VC144 checks (task stack low/tight, last watchdog restart and the stalled…
+  - **VC144:** Stability hardening from the VC143 soak (.110 / .247 TASK_WDT, .110 VC137 `/diag` crash). (1) Task-watchdog culprit: every `esp_task_wdt_reset/add/delete` is linker-wrapped and stamps the task's last feed; the IDF `esp_task_wdt_isr_user_handler` hook writes the…
 
 ### P1
 
@@ -303,7 +329,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.1`
 
-- Date: 2026-11-24
+- Date: 2026-12-18
 - Source commit: `f8e1f424e00651a51f0815848465564cd467502d` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (69836 bytes, 68.2 KiB)
@@ -318,7 +344,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-18
 - Source commit: `1196aeefe2a98952b070a90ab3c41ca8371eb9ea` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70356 bytes, 68.7 KiB)
@@ -333,7 +359,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -348,7 +374,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -367,7 +393,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -381,7 +407,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -405,7 +431,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-18
 - Source commit: `a61c1576602429fbd1e55fe00e583cef53ea4864` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (53819944 bytes, 51.33 MiB)
@@ -420,7 +446,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `6a925e2494777bb4e1a40eb6c3d8f2790873a812` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -435,7 +461,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-18
 - Source commit: `503cdeb885e115b0ddccaa1443fd6fa3585233cf` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -463,7 +489,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-11-26
+- Date: 2026-12-18
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)
@@ -478,7 +504,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.1.16`
 
-- Date: 2026-11-24
+- Date: 2026-12-18
 - Source commit: `945821e7a897883c6dadda80adae347ebf344605` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (1579 bytes, 1.5 KiB)
@@ -493,7 +519,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `latest`
 
-- Date: 2026-11-26
+- Date: 2026-12-18
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)

@@ -82,7 +82,7 @@
         "ATOM_S3",
         "ESP32"
       ],
-      "runtime_config": "PlatformIO builds ESP32_S3 (published as ATOM_S3_R.bin and ATOM_S3.bin; runtime NVS hw_board selects Atom S3 / Atom S3R / Waveshare OPF_WS) and ESP32 (ESP32.bin = LilyGO T-CAN485 only). DTU vs RS485 is a device setting. v0.0.2 hardware soak proven on Atom S3R (.110) only; WS and T-CAN485 are built for feed but not hardware-proven.",
+      "runtime_config": "PlatformIO builds ESP32_S3 (published as ATOM_S3_R.bin; runtime NVS hw_board selects Atom S3R / Waveshare OPF_WS, and still boots a plain Atom S3), ESP32_S3_ATOMS3 (published as ATOM_S3.bin; no PSRAM, no LCD, no DTU), and ESP32 (ESP32.bin = LilyGO T-CAN485 only). DTU vs RS485 is a device setting on the ESP32_S3 image only. v0.0.2 hardware soak proven on Atom S3R (.110) only; WS and T-CAN485 are built for feed but not hardware-proven.",
       "ignored_envs": [
         "ATOM_S3_DTU",
         "ATOM_S3_R_DTU"
@@ -91,7 +91,7 @@
         "ATOM_S3": {
           "filename": "ATOM_S3.bin",
           "envs": [
-            "ESP32_S3"
+            "ESP32_S3_ATOMS3"
           ],
           "required": true
         },
