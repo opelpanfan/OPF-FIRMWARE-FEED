@@ -155,39 +155,65 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
   - VC103: one shared enum id header; magic enum literals in firmware and host tests are replaced with those ids
   - VC104: drop test inverter 9; boolean settings are stored and accepted only as 0 or 1; the firmware image id is a read-only cfg key
 
-#### `latest`
+#### `v0.0.4`
 
-- Date: 2026-12-17
-- Source commit: `e7a87b69adc2c95a0de3662769fe2a488fe24159` (opelpanfan/OPF-STORAGE-DASH)
+- Date: 2026-12-18
+- Source commit: `54f50ec577cb7805029e0a9ce770c3354c10dc27` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
-  - `OPF_ATOM_S3R.bin` (2026304 bytes, 1.93 MiB)
+  - `OPF_ATOM_S3R.bin` (2063808 bytes, 1.97 MiB)
   - `OPF_ATOM_S3R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_ATOM_S3R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_ATOM_S3R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_T2CAN.bin` (1871984 bytes, 1.79 MiB)
+  - `OPF_T2CAN.bin` (1911440 bytes, 1.82 MiB)
   - `OPF_T2CAN.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_T2CAN.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_T2CAN.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_T2CANFD.bin` (1871968 bytes, 1.79 MiB)
-  - `OPF_T2CANFD.boot_app0.bin` (8192 bytes, 8.0 KiB)
-  - `OPF_T2CANFD.bootloader.bin` (15104 bytes, 14.8 KiB)
-  - `OPF_T2CANFD.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS.bin` (1872016 bytes, 1.79 MiB)
+  - `OPF_WS.bin` (1909792 bytes, 1.82 MiB)
   - `OPF_WS.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_WS.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_WS.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS_DASH.bin` (2564528 bytes, 2.45 MiB)
+  - `OPF_WS_DASH.bin` (2603008 bytes, 2.48 MiB)
   - `OPF_WS_DASH.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_WS_DASH.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_WS_DASH.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (1547 bytes, 1.5 KiB)
-  - `SHA256SUMS` (1776 bytes, 1.7 KiB)
-  - `index.json` (8465 bytes, 8.3 KiB)
-- Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_T2CANFD` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
+  - `RELEASE_NOTES.md` (2689 bytes, 2.6 KiB)
+  - `SHA256SUMS` (1416 bytes, 1.4 KiB)
+  - `index.json` (8316 bytes, 8.1 KiB)
+- Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
 - Summary:
-  - Firmware **0.0.4+VC200** (`e7a87b6`, `version_code` 200). Tag `v0.0.4` on `master-grok`, published 17 Dec 2026 (Europe/Vilnius); the earlier v0.0.4 was 0.0.4+VC193 (`822ce51`). VC200 verified on the live .158 pack.
-  - Status page "Why this decision" graph: manual **Close contactors**, **Open contactors** and **Release / Auto** buttons. They use the existing manual contactor open/close path (same as the web `/contactors/open|close` routes, MQTT `cmd/contactor`, dash CAN and BLE) for GPIO,…
-  - New `POST /contactors/release?confirm=1`. `/diag` `decision.contactor` adds `ctc_type`, `manual_ok`, `manual_override` and `delayed_open`.
+  - Firmware **0.0.4+VC226** (`54f50ec`, `version_code` 226). Tag `v0.0.4` on `master-grok`, published 18 Dec 2026 (Europe/Vilnius); the earlier v0.0.4 was 0.0.4+VC200 (`e7a87b6`). VC226 verified on the live .158 pack.
+  - Catalog: OPF_T2CAN is the unified LilyGO T-2CAN / T-2CANFD image (boot-time SPI probe, VC209); the separate OPF_T2CANFD image is no longer built.
+  - OTA: writes paced 10 ms per 32 KB (Web UI and HTTP OTA); only the Core 1 IDLE1 task watchdog is paused while an OTA session is active, and resumed at session end, on an ElegantOTA stall, or after a 180 s guard timeout. Fixes the Core 1 task watchdog crash seen on .158 during OTA.
+
+#### `latest`
+
+- Date: 2026-12-17
+- Source commit: `54f50ec577cb7805029e0a9ce770c3354c10dc27` (opelpanfan/OPF-STORAGE-DASH)
+- Files:
+  - `OPF_ATOM_S3R.bin` (2063808 bytes, 1.97 MiB)
+  - `OPF_ATOM_S3R.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_ATOM_S3R.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_ATOM_S3R.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_T2CAN.bin` (1911440 bytes, 1.82 MiB)
+  - `OPF_T2CAN.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_T2CAN.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_T2CAN.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_WS.bin` (1909792 bytes, 1.82 MiB)
+  - `OPF_WS.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_WS.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_WS.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_WS_DASH.bin` (2603008 bytes, 2.48 MiB)
+  - `OPF_WS_DASH.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_WS_DASH.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_WS_DASH.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `RELEASE_NOTES.md` (2689 bytes, 2.6 KiB)
+  - `SHA256SUMS` (1416 bytes, 1.4 KiB)
+  - `index.json` (8314 bytes, 8.1 KiB)
+- Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
+- Summary:
+  - Firmware **0.0.4+VC226** (`54f50ec`, `version_code` 226). Tag `v0.0.4` on `master-grok`, published 18 Dec 2026 (Europe/Vilnius); the earlier v0.0.4 was 0.0.4+VC200 (`e7a87b6`). VC226 verified on the live .158 pack.
+  - Catalog: OPF_T2CAN is the unified LilyGO T-2CAN / T-2CANFD image (boot-time SPI probe, VC209); the separate OPF_T2CANFD image is no longer built.
+  - OTA: writes paced 10 ms per 32 KB (Web UI and HTTP OTA); only the Core 1 IDLE1 task watchdog is paused while an OTA session is active, and resumed at session end, on an ElegantOTA stall, or after a 180 s guard timeout. Fixes the Core 1 task watchdog crash seen on .158 during OTA.
 
 ### BRIDGE
 
