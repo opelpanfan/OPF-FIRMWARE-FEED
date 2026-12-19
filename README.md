@@ -274,54 +274,54 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 #### `v0.0.4`
 
 - Date: 2026-12-18
-- Source commit: `cd8be5b4f49777de8879bff2ac2bd3c5f164d9a0` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Source commit: `c71c7ede80b798a7dc91adfb13de48523dcd51bd` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
-  - `ATOM_S3.bin` (1576672 bytes, 1.50 MiB)
+  - `ATOM_S3.bin` (1595328 bytes, 1.52 MiB)
   - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ATOM_S3_R.bin` (1894160 bytes, 1.81 MiB)
+  - `ATOM_S3_R.bin` (1911440 bytes, 1.82 MiB)
   - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ESP32.bin` (1599360 bytes, 1.53 MiB)
+  - `ESP32.bin` (1616672 bytes, 1.54 MiB)
   - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
   - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (91172 bytes, 89.0 KiB)
+  - `RELEASE_NOTES.md` (95063 bytes, 92.8 KiB)
   - `SHA256SUMS` (1032 bytes, 1.0 KiB)
-  - `index.json` (95779 bytes, 93.5 KiB)
+  - `index.json` (99655 bytes, 97.3 KiB)
 - Full-install files: `ATOM_S3` yes, `ATOM_S3_R` yes, `ESP32` yes
 - Summary:
-  - **VC146 (v0.0.4):** Upgrade HTTP stack to `esp32async/ESPAsyncWebServer@3.12.1` + `esp32async/AsyncTCP@3.6.1` (fixes connect-and-close burst panic; updates `patch_asyncweb_inflight.py` and `ElegantOTAPro` dependency owner, ignores non-ESP32 transitive deps). Enable…
-  - **VC145:** Web UI Status tab humanized. A health summary at the top (Healthy / Warning / Problem) lists what needs attention in plain English, using the same rules as the header warning badge plus the VC144 checks (task stack low/tight, last watchdog restart and the stalled…
-  - **VC144:** Stability hardening from the VC143 soak (.110 / .247 TASK_WDT, .110 VC137 `/diag` crash). (1) Task-watchdog culprit: every `esp_task_wdt_reset/add/delete` is linker-wrapped and stamps the task's last feed; the IDF `esp_task_wdt_isr_user_handler` hook writes the…
+  - **VC156:** Add strict 3-way MQTT transport selector in Web UI Settings (Plain MQTT default / router WG with zero extra RAM, MQTT over on-device WireGuard, or MQTT + TLS — showing only the active mode's fields and normalizing any legacy conflict on save) and enforce mutual…
+  - **VC155:** Fix `loopTask` 8 KB stack overflow on large USB `CFG APPLY` batches by moving `setupApplyJson` and `mqttCfgRefreshFromNvs` staging buffers to RAII-wiped internal heap (~2.5 KB stack saved); raise lwIP `tiT` tcpip thread stack from `2560 B` to `4096 B` via…
+  - **VC154:** Enable Espressif dynamic TLS record buffers (`CONFIG_MBEDTLS_DYNAMIC_BUFFER=1`, `CONFIG_MBEDTLS_DYNAMIC_FREE_CA_CERT=1`, IN 16 KB on-demand / OUT 1 KB freed when idle) in `lib/opf_mbedtls_small` for no-PSRAM boards (`ESP32_S3_ATOMS3` and `ESP32` T-CAN485), cutting…
 
 #### `latest`
 
 - Date: 2026-12-18
-- Source commit: `cd8be5b4f49777de8879bff2ac2bd3c5f164d9a0` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Source commit: `c71c7ede80b798a7dc91adfb13de48523dcd51bd` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
-  - `ATOM_S3.bin` (1576672 bytes, 1.50 MiB)
+  - `ATOM_S3.bin` (1595328 bytes, 1.52 MiB)
   - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ATOM_S3_R.bin` (1894160 bytes, 1.81 MiB)
+  - `ATOM_S3_R.bin` (1911440 bytes, 1.82 MiB)
   - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ESP32.bin` (1599360 bytes, 1.53 MiB)
+  - `ESP32.bin` (1616672 bytes, 1.54 MiB)
   - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
   - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (91172 bytes, 89.0 KiB)
+  - `RELEASE_NOTES.md` (95063 bytes, 92.8 KiB)
   - `SHA256SUMS` (1032 bytes, 1.0 KiB)
-  - `index.json` (95778 bytes, 93.5 KiB)
+  - `index.json` (99654 bytes, 97.3 KiB)
 - Full-install files: `ATOM_S3` yes, `ATOM_S3_R` yes, `ESP32` yes
 - Summary:
-  - **VC146 (v0.0.4):** Upgrade HTTP stack to `esp32async/ESPAsyncWebServer@3.12.1` + `esp32async/AsyncTCP@3.6.1` (fixes connect-and-close burst panic; updates `patch_asyncweb_inflight.py` and `ElegantOTAPro` dependency owner, ignores non-ESP32 transitive deps). Enable…
-  - **VC145:** Web UI Status tab humanized. A health summary at the top (Healthy / Warning / Problem) lists what needs attention in plain English, using the same rules as the header warning badge plus the VC144 checks (task stack low/tight, last watchdog restart and the stalled…
-  - **VC144:** Stability hardening from the VC143 soak (.110 / .247 TASK_WDT, .110 VC137 `/diag` crash). (1) Task-watchdog culprit: every `esp_task_wdt_reset/add/delete` is linker-wrapped and stamps the task's last feed; the IDF `esp_task_wdt_isr_user_handler` hook writes the…
+  - **VC156:** Add strict 3-way MQTT transport selector in Web UI Settings (Plain MQTT default / router WG with zero extra RAM, MQTT over on-device WireGuard, or MQTT + TLS — showing only the active mode's fields and normalizing any legacy conflict on save) and enforce mutual…
+  - **VC155:** Fix `loopTask` 8 KB stack overflow on large USB `CFG APPLY` batches by moving `setupApplyJson` and `mqttCfgRefreshFromNvs` staging buffers to RAII-wiped internal heap (~2.5 KB stack saved); raise lwIP `tiT` tcpip thread stack from `2560 B` to `4096 B` via…
+  - **VC154:** Enable Espressif dynamic TLS record buffers (`CONFIG_MBEDTLS_DYNAMIC_BUFFER=1`, `CONFIG_MBEDTLS_DYNAMIC_FREE_CA_CERT=1`, IN 16 KB on-demand / OUT 1 KB freed when idle) in `lib/opf_mbedtls_small` for no-PSRAM boards (`ESP32_S3_ATOMS3` and `ESP32` T-CAN485), cutting…
 
 ### P1
 
