@@ -1,5 +1,6 @@
-# BMS v0.0.4 (0.0.4+VC283)
+# BMS v0.0.4 (0.0.4+VC284)
 
+- USB serial: new read-only CFG TELEM command returns one CFG telem <json> line with the same live data as GET /slave-data (pack, cells, temperatures, S-Box, contactors, slaves, PSA DTCs), sent with the paced USB writer, for the OPF USB Lite Live Telemetry page; CFG CAPS advertises telem=1 (VC284).
 - LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).
 - Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).
 - Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).
