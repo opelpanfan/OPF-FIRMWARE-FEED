@@ -1,9 +1,0 @@
-# BMS v0.0.4 (0.0.4+VC283)
-
-- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).
-- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).
-- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).
-- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).
-- USB serial configuration: Ctrl+C (0x03) sent without a newline no longer prefixes the next CFG command, and USB CFG replies are written in 64-byte chunks with bounded pacing and a 4096-byte USB TX buffer, so the long CFG CAPS line and CFG KEYS / CFG GET lists arrive complete on Android USB-OTG hosts (VC283).
-- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).
-- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).
