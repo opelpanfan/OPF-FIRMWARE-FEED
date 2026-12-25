@@ -12,17 +12,17 @@
     "OPF_WS_DASH": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin"
   },
   "sha256": {
-    "OPF_ATOM_S3R": "6e4b7d1489a159dd5d7ed5ab1c91a1dbfd3a64e42fb0007a2eeb510178ee36d9",
-    "OPF_T2CAN": "91688613f6ffaa0c5716b677c60d5d2ad1de7bdd9b13921196ae3955cdd1a6e7",
-    "OPF_WS": "524da7179781a564bd7bb2020a7a1a2353cd991520562df667600eed6f0d4d7a",
-    "OPF_WS_DASH": "793a3f61ad4bdd092d8c42e1bb323d237ff032b05675395aa249e75720dd8b41"
+    "OPF_ATOM_S3R": "5e98b21d87dbf95150f35f52d963409c488d2c3c21ac88fc9ffbd697a308403b",
+    "OPF_T2CAN": "2cc6bfde3c904bf79354b1b63ee3b9e388a8d0e01c035710e18aad4031f77844",
+    "OPF_WS": "20821bb94078d3af0ff69e6786e916fb638d17cfb79a02a7f9df47ab78706a82",
+    "OPF_WS_DASH": "ca7eb82adf5ceab77a817d78ea1e58dcca828f96b14372ba6b60da1d584c15c2"
   },
   "artifacts": [
     {
       "board": "OPF_ATOM_S3R",
       "filename": "OPF_ATOM_S3R.bin",
-      "sha256": "6e4b7d1489a159dd5d7ed5ab1c91a1dbfd3a64e42fb0007a2eeb510178ee36d9",
-      "size": 2269952,
+      "sha256": "5e98b21d87dbf95150f35f52d963409c488d2c3c21ac88fc9ffbd697a308403b",
+      "size": 2270112,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_ATOM_S3R.bin",
       "source_filename": "OPF_ATOM_S3R.bin",
       "install": {
@@ -49,8 +49,8 @@
     {
       "board": "OPF_T2CAN",
       "filename": "OPF_T2CAN.bin",
-      "sha256": "91688613f6ffaa0c5716b677c60d5d2ad1de7bdd9b13921196ae3955cdd1a6e7",
-      "size": 2117424,
+      "sha256": "2cc6bfde3c904bf79354b1b63ee3b9e388a8d0e01c035710e18aad4031f77844",
+      "size": 2117584,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CAN.bin",
       "source_filename": "OPF_T2CAN.bin",
       "install": {
@@ -77,8 +77,8 @@
     {
       "board": "OPF_WS",
       "filename": "OPF_WS.bin",
-      "sha256": "524da7179781a564bd7bb2020a7a1a2353cd991520562df667600eed6f0d4d7a",
-      "size": 2115728,
+      "sha256": "20821bb94078d3af0ff69e6786e916fb638d17cfb79a02a7f9df47ab78706a82",
+      "size": 2115888,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS.bin",
       "source_filename": "OPF_WS.bin",
       "install": {
@@ -105,8 +105,8 @@
     {
       "board": "OPF_WS_DASH",
       "filename": "OPF_WS_DASH.bin",
-      "sha256": "793a3f61ad4bdd092d8c42e1bb323d237ff032b05675395aa249e75720dd8b41",
-      "size": 2816272,
+      "sha256": "ca7eb82adf5ceab77a817d78ea1e58dcca828f96b14372ba6b60da1d584c15c2",
+      "size": 2816416,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin",
       "source_filename": "OPF_WS_DASH.bin",
       "install": {
@@ -135,14 +135,14 @@
     "kind": "workflow_run",
     "repository": "opelpanfan/OPF-STORAGE-DASH",
     "ref": "master-grok",
-    "sha": "b9484267d9be245d1deef9fc82ef3e84c9b7ea79",
+    "sha": "128cd421d9c491ee499fc55bb8d547f195cef302",
     "tag": "v0.0.4",
-    "run_id": 51806264637,
+    "run_id": 51813365446,
     "workflow": "build-and-push-feed.yml",
-    "fw_build": "b948426",
-    "fw_version": "0.0.4+VC282",
-    "version_code": 282
+    "fw_build": "128cd42",
+    "fw_version": "0.0.4+VC283",
+    "version_code": 283
   },
-  "release_notes": "# BMS v0.0.4 (0.0.4+VC282)\n\n- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).\n- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).\n- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).\n- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).\n- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).\n- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).\n",
+  "release_notes": "# BMS v0.0.4 (0.0.4+VC283)\n\n- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).\n- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).\n- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).\n- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).\n- USB serial configuration: Ctrl+C (0x03) sent without a newline no longer prefixes the next CFG command, and USB CFG replies are written in 64-byte chunks with bounded pacing and a 4096-byte USB TX buffer, so the long CFG CAPS line and CFG KEYS / CFG GET lists arrive complete on Android USB-OTG hosts (VC283).\n- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).\n- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).\n",
   "release_notes_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/RELEASE_NOTES.md"
 }
