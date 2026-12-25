@@ -1,4 +1,15 @@
+## 0.0.4+VC166
+- Web UI: fix startup ReferenceError (state undefined) that blanked header/KPIs and hid LoRa tab; RUT Telemetrija layout (status pills, 6 hero KPIs, P1/LoRa strip, 2x2 groups, collapsed advanced registers); null-safe DOM lookups; first section expanded per tab; LCD row and link-button polish; headless runtime test.
+
+## 0.0.4+VC165
+- Web UI: real /dashboard-telemetry + /device field names (Telemetrija, header, pills, profile), power in W everywhere, prof.opf.systems profile catalog, LoRa settings readable on LAN (writes AP-only).
+
+## 0.0.4+VC164
+- Web UI: verbatim RUT visual parity (amber OPFsystems header, unified wide shell, left-accent uppercase collapsible headers, pill sub-tabs, Tamsi tema toggle button, SoC preset chips), live LoRa/P1 telemetry card from GET /api/lora, zero 403 on LAN.
+
 - **VC160:** Optional Web UI **Security** (default OFF): salted PBKDF2-HMAC-SHA256 access password + offline RFC 6238 Google Authenticator TOTP 2FA with inline SVG QR code, 4-slot HttpOnly session cookies, rate limiting, and Bearer/SoftAP recovery.
+- **VC163:** RUT alignment Phases 1-3: strict-CSP external /app.css & /app.js, zero-checkbox 6-tab WebUI preserving all Bridge controls, 2-layer INVERTERIO RIBOS + Momentinis valdymas (Deye reg 128 + 15-min V_bat recalc), MQTT-loss-only failsafe (120 s), allow_writes & allow_remote_ctrl gates, /api/rs485/read FC03/FC04 test, /api/profiles*, stepped MQTT backoff, and compact no-PSRAM RAM footprint.
+- **VC162:** Web UI **Update** tab matches BMS: Select .bin button same 38 px height as the file readout (border-box); Running label with helper line; new **API token** card (Stored API token set/not set, New API token, Save/Clear) using POST /api/setup/save and GET /api/setup/status; no stray Loaded. under Update.
 - **VC161:** Web UI **Security** section moved to **Network**; Google Authenticator 2FA subsection always visible (Set up 2FA disabled with hint until a password is enabled); NTP badge refreshes on load and on entering Network.
 - **VC159:** Bridge **Update** tab aligned with Settings / Network: two gold section bars (FIRMWARE UPLOAD, FIRMWARE URL), 2-column grid with helper text, read-only running version box, OPF-styled file picker (Select .bin + file name/size readout) replacing the raw browser Choose File, outlined Fetch URL button. No backend change.
 - **VC158:** Bridge Web UI now uses the BMS visual design on **Settings**, **Network** and **Update**: gold collapsible section bars (DEVICE SETTINGS, WIFI SETTINGS, MQTT SETTINGS, WIREGUARD VPN, FIRMWARE), 2-column field grid with helper text under each input (no ? tips or status pills), sticky Save/Reload bar, tab label Update, header Bridge Device Console. No backend change.
