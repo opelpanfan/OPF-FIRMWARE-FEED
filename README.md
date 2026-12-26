@@ -155,36 +155,6 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
   - VC103: one shared enum id header; magic enum literals in firmware and host tests are replaced with those ids
   - VC104: drop test inverter 9; boolean settings are stored and accepted only as 0 or 1; the firmware image id is a read-only cfg key
 
-#### `v0.0.4`
-
-- Date: 2026-12-26
-- Source commit: `6d6447218e392bb08b130a62ff231ac0c66118a3` (opelpanfan/OPF-STORAGE-DASH)
-- Files:
-  - `OPF_ATOM_S3R.bin` (2371216 bytes, 2.26 MiB)
-  - `OPF_ATOM_S3R.boot_app0.bin` (8192 bytes, 8.0 KiB)
-  - `OPF_ATOM_S3R.bootloader.bin` (15104 bytes, 14.8 KiB)
-  - `OPF_ATOM_S3R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_T2CAN.bin` (2219024 bytes, 2.12 MiB)
-  - `OPF_T2CAN.boot_app0.bin` (8192 bytes, 8.0 KiB)
-  - `OPF_T2CAN.bootloader.bin` (15104 bytes, 14.8 KiB)
-  - `OPF_T2CAN.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS.bin` (2217184 bytes, 2.11 MiB)
-  - `OPF_WS.boot_app0.bin` (8192 bytes, 8.0 KiB)
-  - `OPF_WS.bootloader.bin` (15104 bytes, 14.8 KiB)
-  - `OPF_WS.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS_DASH.bin` (2932736 bytes, 2.80 MiB)
-  - `OPF_WS_DASH.boot_app0.bin` (8192 bytes, 8.0 KiB)
-  - `OPF_WS_DASH.bootloader.bin` (15104 bytes, 14.8 KiB)
-  - `OPF_WS_DASH.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (7396 bytes, 7.2 KiB)
-  - `SHA256SUMS` (1416 bytes, 1.4 KiB)
-  - `index.json` (13083 bytes, 12.8 KiB)
-- Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
-- Summary:
-  - Boot fix: fixed the boot loop caused by loading the deye_hv 1.0.5 inverter profile, where profile parsing overflowed task stacks. Profile validation now allocates the profile engine on the heap, and profile boot and reload run in a dedicated task with a 16 KB stack. The USB…
-  - Inverter profiles: signed inverter profiles load over WireGuard only, with a simple profile selector, signature verification and offline installation over USB (PROFILE PUT). Public profile downloads, automatic profile assignment, advanced profile settings and web profile…
-  - WireGuard: simplified client setup by uploading or pasting a .conf file (VC301).
-
 #### `latest`
 
 - Date: 2026-12-26
