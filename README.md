@@ -157,7 +157,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.4`
 
-- Date: unknown
+- Date: 2026-12-26
 - Source commit: `f2932b7a61a3c8e39c047b7b9918d33ab730e7cb` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3R.bin` (2360544 bytes, 2.25 MiB)
@@ -274,17 +274,17 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 #### `v0.0.4`
 
 - Date: 2026-12-26
-- Source commit: `04e38c87683d15eedcd3d73e521a8bec422d533d` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Source commit: `d5f9dcd929cf2bd6bfac5b4136758cf3c4213da6` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
-  - `ATOM_S3.bin` (1656848 bytes, 1.58 MiB)
+  - `ATOM_S3.bin` (1669520 bytes, 1.59 MiB)
   - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ATOM_S3_R.bin` (1976528 bytes, 1.88 MiB)
+  - `ATOM_S3_R.bin` (1988912 bytes, 1.90 MiB)
   - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ESP32.bin` (1674144 bytes, 1.60 MiB)
+  - `ESP32.bin` (1687056 bytes, 1.61 MiB)
   - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
   - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
@@ -300,17 +300,17 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 #### `latest`
 
 - Date: 2026-12-26
-- Source commit: `04e38c87683d15eedcd3d73e521a8bec422d533d` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
+- Source commit: `d5f9dcd929cf2bd6bfac5b4136758cf3c4213da6` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
-  - `ATOM_S3.bin` (1656848 bytes, 1.58 MiB)
+  - `ATOM_S3.bin` (1669520 bytes, 1.59 MiB)
   - `ATOM_S3.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ATOM_S3_R.bin` (1976528 bytes, 1.88 MiB)
+  - `ATOM_S3_R.bin` (1988912 bytes, 1.90 MiB)
   - `ATOM_S3_R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ATOM_S3_R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `ATOM_S3_R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `ESP32.bin` (1674144 bytes, 1.60 MiB)
+  - `ESP32.bin` (1687056 bytes, 1.61 MiB)
   - `ESP32.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `ESP32.bootloader.bin` (18992 bytes, 18.5 KiB)
   - `ESP32.partitions.bin` (3072 bytes, 3.0 KiB)
