@@ -1,22 +1,4 @@
-# BMS v0.0.4 (0.0.4+VC303)
-
-- Boot fix: fixed the boot loop caused by loading the deye_hv 1.0.5 inverter profile, where profile parsing overflowed task stacks. Profile validation now allocates the profile engine on the heap, and profile boot and reload run in a dedicated task with a 16 KB stack. The USB profile and profile fetch task stacks increased from 9 KB to 12 KB. The boot failure counter is saved to NVS before the active profile is validated, so automatic rollback works if a profile still crashes at startup (VC303).
-
-- Inverter profiles: signed inverter profiles load over WireGuard only, with a simple profile selector, signature verification and offline installation over USB (PROFILE PUT). Public profile downloads, automatic profile assignment, advanced profile settings and web profile uploads were removed (VC302).
-
-- WireGuard: simplified client setup by uploading or pasting a .conf file (VC301).
-
-- USB serial: added Bridge-compatible signed USB PROFILE commands (VC300).
-
-- Serial logs: added UTF-8 icons to key serial log lines (VC299).
-
-- Communication: MQTT telemetry is CBOR-only. RS485 polling backs off when the inverter is silent, and CAN receive processing is bounded (VC298).
-
-- Stability: RS485 slot data is copied under a single lock, LVGL redraws are reduced, and reset diagnostics were added (VC297).
-
-- Inverter profiles: simple inverter profile selector with an update indicator (VC296).
-
-- OPF_WS_DASH: faster LVGL refresh (16 ms) and touch polling (10 ms), with display metrics in /diag (VC295).
+# BMS v0.0.4 (0.0.4+VC294)
 
 - Inverter: support for profile 1.0.5, editable static inverter limits saved in NVS and restored at boot, simplified profile selection, collapsed telemetry table and preloaded control values (VC294).
 
