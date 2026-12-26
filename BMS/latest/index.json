@@ -12,17 +12,17 @@
     "OPF_WS_DASH": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin"
   },
   "sha256": {
-    "OPF_ATOM_S3R": "358189426e199961e9773b017cbc06df88e16129f7c3d432fbfc97c476114b83",
-    "OPF_T2CAN": "4acd4e828191b8148431182917c05ee2e6e5dbc508aa7e11243c6a6cd64dec25",
-    "OPF_WS": "752787b633cd0493f60424e66b31db0d686581e3a9227bc27e35e155661945ea",
-    "OPF_WS_DASH": "c31187d9c76f0abe6cce7ba19d48a9a4a7932d702935f2cb676fc09c037b6978"
+    "OPF_ATOM_S3R": "2527374ee5c5118a5aec4217159e3029baaac6e184021566e0271c890a9ebd0b",
+    "OPF_T2CAN": "798e7d4cf1d77d248381ea5f5c874503279418bbf00c7f94fe0880ea7097efc3",
+    "OPF_WS": "d9fd2c070e3ec6045d9c8b1d93218d7638b3c383b214d4f98df9b9e9fbee5f2f",
+    "OPF_WS_DASH": "93e42b11dc972cf774afa618ac499c0d52d0d0ddb22dff494212d9cea322859e"
   },
   "artifacts": [
     {
       "board": "OPF_ATOM_S3R",
       "filename": "OPF_ATOM_S3R.bin",
-      "sha256": "358189426e199961e9773b017cbc06df88e16129f7c3d432fbfc97c476114b83",
-      "size": 2316464,
+      "sha256": "2527374ee5c5118a5aec4217159e3029baaac6e184021566e0271c890a9ebd0b",
+      "size": 2360544,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_ATOM_S3R.bin",
       "source_filename": "OPF_ATOM_S3R.bin",
       "install": {
@@ -49,8 +49,8 @@
     {
       "board": "OPF_T2CAN",
       "filename": "OPF_T2CAN.bin",
-      "sha256": "4acd4e828191b8148431182917c05ee2e6e5dbc508aa7e11243c6a6cd64dec25",
-      "size": 2163952,
+      "sha256": "798e7d4cf1d77d248381ea5f5c874503279418bbf00c7f94fe0880ea7097efc3",
+      "size": 2208320,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CAN.bin",
       "source_filename": "OPF_T2CAN.bin",
       "install": {
@@ -77,8 +77,8 @@
     {
       "board": "OPF_WS",
       "filename": "OPF_WS.bin",
-      "sha256": "752787b633cd0493f60424e66b31db0d686581e3a9227bc27e35e155661945ea",
-      "size": 2162176,
+      "sha256": "d9fd2c070e3ec6045d9c8b1d93218d7638b3c383b214d4f98df9b9e9fbee5f2f",
+      "size": 2206672,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS.bin",
       "source_filename": "OPF_WS.bin",
       "install": {
@@ -105,8 +105,8 @@
     {
       "board": "OPF_WS_DASH",
       "filename": "OPF_WS_DASH.bin",
-      "sha256": "c31187d9c76f0abe6cce7ba19d48a9a4a7932d702935f2cb676fc09c037b6978",
-      "size": 2870176,
+      "sha256": "93e42b11dc972cf774afa618ac499c0d52d0d0ddb22dff494212d9cea322859e",
+      "size": 2919424,
       "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin",
       "source_filename": "OPF_WS_DASH.bin",
       "install": {
@@ -135,14 +135,14 @@
     "kind": "workflow_run",
     "repository": "opelpanfan/OPF-STORAGE-DASH",
     "ref": "master-grok",
-    "sha": "b06f537a4fcace17b6691fa8302227ec14fb6cad",
+    "sha": "f2932b7a61a3c8e39c047b7b9918d33ab730e7cb",
     "tag": "v0.0.4",
-    "run_id": 51960308422,
+    "run_id": 51972925868,
     "workflow": "build-and-push-feed.yml",
-    "fw_build": "b06f537",
-    "fw_version": "0.0.4+VC291",
-    "version_code": 291
+    "fw_build": "f2932b7",
+    "fw_version": "0.0.4+VC294",
+    "version_code": 294
   },
-  "release_notes": "# BMS v0.0.4 (0.0.4+VC291)\n\n- OPF_WS_DASH: restored master_dash active-low CH422G contactor polarity (DO_0 precharge and DO_1 positive). Both outputs initialize HIGH (off) at boot. OPF_WS and OPF_T2CAN are unchanged (VC291).\n\n- Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline max export (VC290).\n\n- BMS MQTT: optional CBOR v1 on rt, cell_data, temp_data, health, cmd/ack and inverter cmd_ack. Setting bms_telemetry_format json (default) | cbor | both via GET/POST /api/settings and the English MQTT Settings section. The default keeps the original JSON and CSV payloads unchanged; both also publishes CBOR to <topic>/cbor. See docs/CBOR-BMS-TELEMETRY-V1.md (VC289).\n- Inverter MQTT: optional CBOR v1 telemetry like Bridge VC173 and OPF X300RS. Setting telemetry_format json (default) | cbor | both via GET/POST /api/inv/parallel and the English Inverter MQTT client section. json keeps the unchanged JSON on <inv_mqtt_base>/<id>/telemetry, cbor sends raw CBOR v1 there, both sends JSON there and CBOR v1 on <inv_mqtt_base>/<id>/telemetry/cbor. BMS pack MQTT topics and payloads are unchanged (VC288).\n- Inverter control: X300RS parallel inverters like Bridge VC172/VC174/VC175. Settings inverter_count (1..16, default 1) and parallel_control_mode (master default | individual) via GET/POST /api/inv/parallel and the English Inverter MQTT client section. Consecutive Modbus slave IDs are polled and inverter telemetry always carries inverters[] sorted by slave_id. Individual mode splits import/export by SoC with water-filling and an equal-split fallback, and applies self-use and failsafe to every inverter. Persistent 15-min future slots on <base>/<id>/cmd/schedule (and key schedule on cmd) with dispatcher-agent cmd_ack (cmd_id, slot_count, valid_until), stored in NVS across reboots; 15-min import recalc re-dispatches the last import (VC287).\n- Web UI: Inverter limits fields are grouped by meaning like Bridge VC177, with English labels: Max grid import | Max grid export, Max PV power | Max inverter power, Max battery charge | Max battery discharge, Battery capacity | Grid charging allowed (two per row), then Shutdown SoC | Low SoC | Recovery SoC on one row. Field IDs and the limits API are unchanged (VC286).\n- LCD dash: the Settings CONSOLE tab is renamed DETAILS and lists chip and firmware details (board, chip, CPU, firmware, ID, MAC, uptime, reset reason, heap and PSRAM), network and comms (Wi-Fi, IP, RSSI, MQTT, broker, role, link, slaves, inverter) and pack and contactor state; RESET now needs a second tap within 5 s, and OPEN CONTACTORS / CLOSE CONTACTORS (also two-tap) and AUTO control the contactors through the same logic as BLE (VC285).\n- USB serial: new read-only CFG TELEM command returns one CFG telem <json> line with the same live data as GET /slave-data (pack, cells, temperatures, S-Box, contactors, slaves, PSA DTCs), sent with the paced USB writer, for the OPF USB Lite Live Telemetry page; CFG CAPS advertises telem=1 (VC284).\n- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).\n- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).\n- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).\n- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).\n- USB serial configuration: Ctrl+C (0x03) sent without a newline no longer prefixes the next CFG command, and USB CFG replies are written in 64-byte chunks with bounded pacing and a 4096-byte USB TX buffer, so the long CFG CAPS line and CFG KEYS / CFG GET lists arrive complete on Android USB-OTG hosts (VC283).\n- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).\n- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).\n",
+  "release_notes": "# BMS v0.0.4 (0.0.4+VC294)\n\n- Inverter: support for profile 1.0.5, editable static inverter limits saved in NVS and restored at boot, simplified profile selection, collapsed telemetry table and preloaded control values (VC294).\n\n- OPF_WS_DASH: faster screen changes and touch, home screen drawn before the backlight turns on, fewer redundant redraws, frame-synchronized large updates and serialized CH422G access. LCD PV Power shows live generation and never the deye_hv Max PV Power limit. Profile confirmation NVS write moved off the rs485_poll PSRAM stack; active-profile HTTP response keeps its buffer until sent (VC293).\n\n- OPF_WS_DASH: home screen shows PV Power when RS485 inverter control is enabled and live PV telemetry is available, and shows the active Wi-Fi STA or AP IP address instead of battery chemistry (VC292).\n\n- OPF_WS_DASH: restored master_dash active-low CH422G contactor polarity (DO_0 precharge and DO_1 positive). Both outputs initialize HIGH (off) at boot. OPF_WS and OPF_T2CAN are unchanged (VC291).\n\n- Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline max export (VC290).\n\n- BMS MQTT: optional CBOR v1 on rt, cell_data, temp_data, health, cmd/ack and inverter cmd_ack. Setting bms_telemetry_format json (default) | cbor | both via GET/POST /api/settings and the English MQTT Settings section. The default keeps the original JSON and CSV payloads unchanged; both also publishes CBOR to <topic>/cbor. See docs/CBOR-BMS-TELEMETRY-V1.md (VC289).\n- Inverter MQTT: optional CBOR v1 telemetry like Bridge VC173 and OPF X300RS. Setting telemetry_format json (default) | cbor | both via GET/POST /api/inv/parallel and the English Inverter MQTT client section. json keeps the unchanged JSON on <inv_mqtt_base>/<id>/telemetry, cbor sends raw CBOR v1 there, both sends JSON there and CBOR v1 on <inv_mqtt_base>/<id>/telemetry/cbor. BMS pack MQTT topics and payloads are unchanged (VC288).\n- Inverter control: X300RS parallel inverters like Bridge VC172/VC174/VC175. Settings inverter_count (1..16, default 1) and parallel_control_mode (master default | individual) via GET/POST /api/inv/parallel and the English Inverter MQTT client section. Consecutive Modbus slave IDs are polled and inverter telemetry always carries inverters[] sorted by slave_id. Individual mode splits import/export by SoC with water-filling and an equal-split fallback, and applies self-use and failsafe to every inverter. Persistent 15-min future slots on <base>/<id>/cmd/schedule (and key schedule on cmd) with dispatcher-agent cmd_ack (cmd_id, slot_count, valid_until), stored in NVS across reboots; 15-min import recalc re-dispatches the last import (VC287).\n- Web UI: Inverter limits fields are grouped by meaning like Bridge VC177, with English labels: Max grid import | Max grid export, Max PV power | Max inverter power, Max battery charge | Max battery discharge, Battery capacity | Grid charging allowed (two per row), then Shutdown SoC | Low SoC | Recovery SoC on one row. Field IDs and the limits API are unchanged (VC286).\n- LCD dash: the Settings CONSOLE tab is renamed DETAILS and lists chip and firmware details (board, chip, CPU, firmware, ID, MAC, uptime, reset reason, heap and PSRAM), network and comms (Wi-Fi, IP, RSSI, MQTT, broker, role, link, slaves, inverter) and pack and contactor state; RESET now needs a second tap within 5 s, and OPEN CONTACTORS / CLOSE CONTACTORS (also two-tap) and AUTO control the contactors through the same logic as BLE (VC285).\n- USB serial: new read-only CFG TELEM command returns one CFG telem <json> line with the same live data as GET /slave-data (pack, cells, temperatures, S-Box, contactors, slaves, PSA DTCs), sent with the paced USB writer, for the OPF USB Lite Live Telemetry page; CFG CAPS advertises telem=1 (VC284).\n- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).\n- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).\n- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).\n- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).\n- USB serial configuration: Ctrl+C (0x03) sent without a newline no longer prefixes the next CFG command, and USB CFG replies are written in 64-byte chunks with bounded pacing and a 4096-byte USB TX buffer, so the long CFG CAPS line and CFG KEYS / CFG GET lists arrive complete on Android USB-OTG hosts (VC283).\n- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).\n- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).\n",
   "release_notes_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/RELEASE_NOTES.md"
 }

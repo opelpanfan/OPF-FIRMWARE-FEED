@@ -1,4 +1,10 @@
-# BMS v0.0.4 (0.0.4+VC291)
+# BMS v0.0.4 (0.0.4+VC294)
+
+- Inverter: support for profile 1.0.5, editable static inverter limits saved in NVS and restored at boot, simplified profile selection, collapsed telemetry table and preloaded control values (VC294).
+
+- OPF_WS_DASH: faster screen changes and touch, home screen drawn before the backlight turns on, fewer redundant redraws, frame-synchronized large updates and serialized CH422G access. LCD PV Power shows live generation and never the deye_hv Max PV Power limit. Profile confirmation NVS write moved off the rs485_poll PSRAM stack; active-profile HTTP response keeps its buffer until sent (VC293).
+
+- OPF_WS_DASH: home screen shows PV Power when RS485 inverter control is enabled and live PV telemetry is available, and shows the active Wi-Fi STA or AP IP address instead of battery chemistry (VC292).
 
 - OPF_WS_DASH: restored master_dash active-low CH422G contactor polarity (DO_0 precharge and DO_1 positive). Both outputs initialize HIGH (off) at boot. OPF_WS and OPF_T2CAN are unchanged (VC291).
 
