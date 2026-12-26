@@ -89,7 +89,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-26
 - Source commit: `e4fd3b3104efc6d39a3f68da094aa294cdb77ba7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1865776 bytes, 1.78 MiB)
@@ -123,7 +123,7 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `ad85bc927744fef95da325e78eb8060a79ca1aa7` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
   - `OPF_ATOM_S3.bin` (1875152 bytes, 1.79 MiB)
@@ -155,35 +155,65 @@ Source repository: `opelpanfan/OPF-STORAGE-DASH`
   - VC103: one shared enum id header; magic enum literals in firmware and host tests are replaced with those ids
   - VC104: drop test inverter 9; boolean settings are stored and accepted only as 0 or 1; the firmware image id is a read-only cfg key
 
-#### `latest`
+#### `v0.0.4`
 
-- Date: 2026-12-26
-- Source commit: `1be2a9e817113f5944eea20f008e4186c9317558` (opelpanfan/OPF-STORAGE-DASH)
+- Date: unknown
+- Source commit: `6844b3f222db8455461724cd80e1a83a8bb96280` (opelpanfan/OPF-STORAGE-DASH)
 - Files:
-  - `OPF_ATOM_S3R.bin` (2305792 bytes, 2.20 MiB)
+  - `OPF_ATOM_S3R.bin` (2316464 bytes, 2.21 MiB)
   - `OPF_ATOM_S3R.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_ATOM_S3R.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_ATOM_S3R.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_T2CAN.bin` (2153312 bytes, 2.05 MiB)
+  - `OPF_T2CAN.bin` (2163952 bytes, 2.06 MiB)
   - `OPF_T2CAN.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_T2CAN.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_T2CAN.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS.bin` (2151392 bytes, 2.05 MiB)
+  - `OPF_WS.bin` (2162176 bytes, 2.06 MiB)
   - `OPF_WS.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_WS.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_WS.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `OPF_WS_DASH.bin` (2859920 bytes, 2.73 MiB)
+  - `OPF_WS_DASH.bin` (2870176 bytes, 2.74 MiB)
   - `OPF_WS_DASH.boot_app0.bin` (8192 bytes, 8.0 KiB)
   - `OPF_WS_DASH.bootloader.bin` (15104 bytes, 14.8 KiB)
   - `OPF_WS_DASH.partitions.bin` (3072 bytes, 3.0 KiB)
-  - `RELEASE_NOTES.md` (4216 bytes, 4.1 KiB)
+  - `RELEASE_NOTES.md` (4886 bytes, 4.8 KiB)
   - `SHA256SUMS` (1416 bytes, 1.4 KiB)
-  - `index.json` (9872 bytes, 9.6 KiB)
+  - `index.json` (10547 bytes, 10.3 KiB)
 - Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
 - Summary:
+  - Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline…
+  - BMS MQTT: optional CBOR v1 on rt, cell_data, temp_data, health, cmd/ack and inverter cmd_ack. Setting bms_telemetry_format json (default) | cbor | both via GET/POST /api/settings and the English MQTT Settings section. The default keeps the original JSON and CSV payloads…
   - Inverter MQTT: optional CBOR v1 telemetry like Bridge VC173 and OPF X300RS. Setting telemetry_format json (default) | cbor | both via GET/POST /api/inv/parallel and the English Inverter MQTT client section. json keeps the unchanged JSON on <inv_mqtt_base>/<id>/telemetry, cbor…
-  - Inverter control: X300RS parallel inverters like Bridge VC172/VC174/VC175. Settings inverter_count (1..16, default 1) and parallel_control_mode (master default | individual) via GET/POST /api/inv/parallel and the English Inverter MQTT client section. Consecutive Modbus slave…
-  - Web UI: Inverter limits fields are grouped by meaning like Bridge VC177, with English labels: Max grid import | Max grid export, Max PV power | Max inverter power, Max battery charge | Max battery discharge, Battery capacity | Grid charging allowed (two per row), then Shutdown…
+
+#### `latest`
+
+- Date: 2026-12-26
+- Source commit: `6844b3f222db8455461724cd80e1a83a8bb96280` (opelpanfan/OPF-STORAGE-DASH)
+- Files:
+  - `OPF_ATOM_S3R.bin` (2316464 bytes, 2.21 MiB)
+  - `OPF_ATOM_S3R.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_ATOM_S3R.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_ATOM_S3R.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_T2CAN.bin` (2163952 bytes, 2.06 MiB)
+  - `OPF_T2CAN.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_T2CAN.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_T2CAN.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_WS.bin` (2162176 bytes, 2.06 MiB)
+  - `OPF_WS.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_WS.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_WS.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `OPF_WS_DASH.bin` (2870176 bytes, 2.74 MiB)
+  - `OPF_WS_DASH.boot_app0.bin` (8192 bytes, 8.0 KiB)
+  - `OPF_WS_DASH.bootloader.bin` (15104 bytes, 14.8 KiB)
+  - `OPF_WS_DASH.partitions.bin` (3072 bytes, 3.0 KiB)
+  - `RELEASE_NOTES.md` (4886 bytes, 4.8 KiB)
+  - `SHA256SUMS` (1416 bytes, 1.4 KiB)
+  - `index.json` (10545 bytes, 10.3 KiB)
+- Full-install files: `OPF_WS` yes, `OPF_T2CAN` yes, `OPF_ATOM_S3R` yes, `OPF_WS_DASH` yes
+- Summary:
+  - Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline…
+  - BMS MQTT: optional CBOR v1 on rt, cell_data, temp_data, health, cmd/ack and inverter cmd_ack. Setting bms_telemetry_format json (default) | cbor | both via GET/POST /api/settings and the English MQTT Settings section. The default keeps the original JSON and CSV payloads…
+  - Inverter MQTT: optional CBOR v1 telemetry like Bridge VC173 and OPF X300RS. Setting telemetry_format json (default) | cbor | both via GET/POST /api/inv/parallel and the English Inverter MQTT client section. json keeps the unchanged JSON on <inv_mqtt_base>/<id>/telemetry, cbor…
 
 ### BRIDGE
 
@@ -191,7 +221,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.2`
 
-- Date: 2026-11-20
+- Date: 2026-12-26
 - Source commit: `a1cc2bb58d02bcd9a44bedc896484b6c4d62971f` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (2028112 bytes, 1.93 MiB)
@@ -217,7 +247,7 @@ Source repository: `opelpanfan/OPF-STORAGE-M5-BRIDGE`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `2cbc83552b50fbfb2e024ce80c820ace77ee4acc` (opelpanfan/OPF-STORAGE-M5-BRIDGE)
 - Files:
   - `ATOM_S3.bin` (1930192 bytes, 1.84 MiB)
@@ -299,7 +329,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.1`
 
-- Date: 2026-11-24
+- Date: 2026-12-26
 - Source commit: `f8e1f424e00651a51f0815848465564cd467502d` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (69836 bytes, 68.2 KiB)
@@ -314,7 +344,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-26
 - Source commit: `1196aeefe2a98952b070a90ab3c41ca8371eb9ea` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70356 bytes, 68.7 KiB)
@@ -329,7 +359,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -344,7 +374,7 @@ Source repository: `opelpanfan/OPF-P1`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `c94a98f79e2473185ffc1ca3ef9becf2540e34dc` (opelpanfan/OPF-P1)
 - Files:
   - `RAK3172_RX.bin` (70372 bytes, 68.7 KiB)
@@ -363,7 +393,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -377,7 +407,7 @@ Source repository: `opelpanfan/OPF-CONFIG-APP`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `16bef971e14167808eed32daebdb4a349e005e29` (opelpanfan/OPF-CONFIG-APP)
 - Files:
   - `RELEASE_NOTES.md` (14671 bytes, 14.3 KiB)
@@ -401,7 +431,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.2`
 
-- Date: 2026-11-24
+- Date: 2026-12-26
 - Source commit: `a61c1576602429fbd1e55fe00e583cef53ea4864` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (53819944 bytes, 51.33 MiB)
@@ -416,7 +446,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `v0.0.3`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `6a925e2494777bb4e1a40eb6c3d8f2790873a812` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -431,7 +461,7 @@ Source repository: `opelpanfan/OPF-FLASHER`
 
 #### `latest`
 
-- Date: 2026-11-27
+- Date: 2026-12-26
 - Source commit: `503cdeb885e115b0ddccaa1443fd6fa3585233cf` (opelpanfan/OPF-FLASHER)
 - Files:
   - `OPF-FLASHER-linux-amd64.deb` (54369188 bytes, 51.85 MiB)
@@ -459,7 +489,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.0.2`
 
-- Date: 2026-11-26
+- Date: 2026-12-26
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)
@@ -474,7 +504,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `v0.1.16`
 
-- Date: 2026-11-24
+- Date: 2026-12-26
 - Source commit: `945821e7a897883c6dadda80adae347ebf344605` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (1579 bytes, 1.5 KiB)
@@ -489,7 +519,7 @@ Source repository: `opelpanfan/OPF-RACE-DASH`
 
 #### `latest`
 
-- Date: 2026-11-26
+- Date: 2026-12-26
 - Source commit: `f221cfea804e5e722623990af2b2aa1446562fc2` (opelpanfan/OPF-RACE-DASH)
 - Files:
   - `RELEASE_NOTES.md` (2752 bytes, 2.7 KiB)
