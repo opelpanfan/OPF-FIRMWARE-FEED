@@ -1,4 +1,6 @@
-# BMS v0.0.4 (0.0.4+VC290)
+# BMS v0.0.4 (0.0.4+VC291)
+
+- OPF_WS_DASH: restored master_dash active-low CH422G contactor polarity (DO_0 precharge and DO_1 positive). Both outputs initialize HIGH (off) at boot. OPF_WS and OPF_T2CAN are unchanged (VC291).
 
 - Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline max export (VC290).
 
