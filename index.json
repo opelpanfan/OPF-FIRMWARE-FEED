@@ -164,16 +164,16 @@
         "ESP32"
       ],
       "sha256": {
-        "ATOM_S3": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-        "ATOM_S3_R": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-        "ESP32": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc"
+        "ATOM_S3": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+        "ATOM_S3_R": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+        "ESP32": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce"
       },
       "artifacts": [
         {
           "board": "ATOM_S3",
           "filename": "ATOM_S3.bin",
-          "sha256": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-          "size": 1612384,
+          "sha256": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+          "size": 1656848,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ATOM_S3.bin",
           "install": {
             "bootloader": {
@@ -199,8 +199,8 @@
         {
           "board": "ATOM_S3_R",
           "filename": "ATOM_S3_R.bin",
-          "sha256": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-          "size": 1930832,
+          "sha256": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+          "size": 1976528,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ATOM_S3_R.bin",
           "install": {
             "bootloader": {
@@ -226,8 +226,8 @@
         {
           "board": "ESP32",
           "filename": "ESP32.bin",
-          "sha256": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc",
-          "size": 1631456,
+          "sha256": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce",
+          "size": 1674144,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ESP32.bin",
           "install": {
             "bootloader": {
@@ -1083,16 +1083,16 @@
           "ESP32"
         ],
         "sha256": {
-          "ATOM_S3": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-          "ATOM_S3_R": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-          "ESP32": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc"
+          "ATOM_S3": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+          "ATOM_S3_R": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+          "ESP32": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce"
         },
         "artifacts": [
           {
             "board": "ATOM_S3",
             "filename": "ATOM_S3.bin",
-            "sha256": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-            "size": 1612384,
+            "sha256": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+            "size": 1656848,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ATOM_S3.bin",
             "install": {
               "bootloader": {
@@ -1118,8 +1118,8 @@
           {
             "board": "ATOM_S3_R",
             "filename": "ATOM_S3_R.bin",
-            "sha256": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-            "size": 1930832,
+            "sha256": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+            "size": 1976528,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ATOM_S3_R.bin",
             "install": {
               "bootloader": {
@@ -1145,8 +1145,8 @@
           {
             "board": "ESP32",
             "filename": "ESP32.bin",
-            "sha256": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc",
-            "size": 1631456,
+            "sha256": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce",
+            "size": 1674144,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/latest/ESP32.bin",
             "install": {
               "bootloader": {
@@ -1187,17 +1187,17 @@
             "ESP32"
           ],
           "sha256": {
-            "ATOM_S3": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-            "ATOM_S3_R": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-            "ESP32": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc"
+            "ATOM_S3": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+            "ATOM_S3_R": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+            "ESP32": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce"
           },
           "index_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/v0.0.4/index.json",
           "artifacts": [
             {
               "board": "ATOM_S3",
               "filename": "ATOM_S3.bin",
-              "sha256": "b1cca874a871dc48cbf1a96e4996c2a53536a512e16ae6f7fa497c25d5854c53",
-              "size": 1612384,
+              "sha256": "a27c89151e52b1c252d5b5e2dbd92fcf1d047e756569d409c467a36a5c63c23e",
+              "size": 1656848,
               "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/v0.0.4/ATOM_S3.bin",
               "install": {
                 "bootloader": {
@@ -1223,8 +1223,8 @@
             {
               "board": "ATOM_S3_R",
               "filename": "ATOM_S3_R.bin",
-              "sha256": "d48e58322375f2cda2215ba11b3ce7abc56ddbf00026a6acf8e546cbcb8106a4",
-              "size": 1930832,
+              "sha256": "8421ca7d9406aa4a9e0294ad573baf9be42cac8578319fc96f69558f175ab93f",
+              "size": 1976528,
               "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/v0.0.4/ATOM_S3_R.bin",
               "install": {
                 "bootloader": {
@@ -1250,8 +1250,8 @@
             {
               "board": "ESP32",
               "filename": "ESP32.bin",
-              "sha256": "eff7d781a284f03b384ffea1673ca31f2ec989682cfc555f226f5e944548d9bc",
-              "size": 1631456,
+              "sha256": "e21a64d7ec32587879e44609241b8e7089b086c87696ff53961668439759dcce",
+              "size": 1674144,
               "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BRIDGE/v0.0.4/ESP32.bin",
               "install": {
                 "bootloader": {
