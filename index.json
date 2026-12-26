@@ -10,10 +10,12 @@
       "available": true,
       "semver": "0.0.4",
       "version": "0.0.4",
-      "matched_folder": null,
-      "matches_folders": [],
-      "highest_semver_folder": "v0.0.3",
-      "highest_semver_is_latest": false,
+      "matched_folder": "v0.0.4",
+      "matches_folders": [
+        "v0.0.4"
+      ],
+      "highest_semver_folder": "v0.0.4",
+      "highest_semver_is_latest": true,
       "index_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/index.json",
       "boards": [
         "OPF_ATOM_S3R",
@@ -22,17 +24,17 @@
         "OPF_WS_DASH"
       ],
       "sha256": {
-        "OPF_ATOM_S3R": "461eabdfde0dd61e230477661ac612bcf401bcead566a1ec6f3455c41e937204",
-        "OPF_T2CAN": "aff127be4608783238d992558cbde65aea6d036eeae709891a9789b5cbe1d58d",
-        "OPF_WS": "7ce245cc64aac3db1e3d0a5cf6e1d44f840191fcfe657ba61a36ea7b7b00764b",
-        "OPF_WS_DASH": "f6b33522960d092bd0183420215bc4aa7d5aac037aff09bf6da0fe4d20cad1f0"
+        "OPF_ATOM_S3R": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+        "OPF_T2CAN": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+        "OPF_WS": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+        "OPF_WS_DASH": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f"
       },
       "artifacts": [
         {
           "board": "OPF_ATOM_S3R",
           "filename": "OPF_ATOM_S3R.bin",
-          "sha256": "461eabdfde0dd61e230477661ac612bcf401bcead566a1ec6f3455c41e937204",
-          "size": 2370848,
+          "sha256": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+          "size": 2371216,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_ATOM_S3R.bin",
           "source_filename": "OPF_ATOM_S3R.bin",
           "install": {
@@ -59,8 +61,8 @@
         {
           "board": "OPF_T2CAN",
           "filename": "OPF_T2CAN.bin",
-          "sha256": "aff127be4608783238d992558cbde65aea6d036eeae709891a9789b5cbe1d58d",
-          "size": 2218688,
+          "sha256": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+          "size": 2219024,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CAN.bin",
           "source_filename": "OPF_T2CAN.bin",
           "install": {
@@ -87,8 +89,8 @@
         {
           "board": "OPF_WS",
           "filename": "OPF_WS.bin",
-          "sha256": "7ce245cc64aac3db1e3d0a5cf6e1d44f840191fcfe657ba61a36ea7b7b00764b",
-          "size": 2216832,
+          "sha256": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+          "size": 2217184,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS.bin",
           "source_filename": "OPF_WS.bin",
           "install": {
@@ -115,8 +117,8 @@
         {
           "board": "OPF_WS_DASH",
           "filename": "OPF_WS_DASH.bin",
-          "sha256": "f6b33522960d092bd0183420215bc4aa7d5aac037aff09bf6da0fe4d20cad1f0",
-          "size": 2932416,
+          "sha256": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f",
+          "size": 2932736,
           "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin",
           "source_filename": "OPF_WS_DASH.bin",
           "install": {
@@ -454,10 +456,12 @@
         "available": true,
         "semver": "0.0.4",
         "version": "0.0.4",
-        "matched_folder": null,
-        "matches_folders": [],
-        "highest_semver_folder": "v0.0.3",
-        "highest_semver_is_latest": false,
+        "matched_folder": "v0.0.4",
+        "matches_folders": [
+          "v0.0.4"
+        ],
+        "highest_semver_folder": "v0.0.4",
+        "highest_semver_is_latest": true,
         "index_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/index.json",
         "boards": [
           "OPF_ATOM_S3R",
@@ -466,17 +470,17 @@
           "OPF_WS_DASH"
         ],
         "sha256": {
-          "OPF_ATOM_S3R": "461eabdfde0dd61e230477661ac612bcf401bcead566a1ec6f3455c41e937204",
-          "OPF_T2CAN": "aff127be4608783238d992558cbde65aea6d036eeae709891a9789b5cbe1d58d",
-          "OPF_WS": "7ce245cc64aac3db1e3d0a5cf6e1d44f840191fcfe657ba61a36ea7b7b00764b",
-          "OPF_WS_DASH": "f6b33522960d092bd0183420215bc4aa7d5aac037aff09bf6da0fe4d20cad1f0"
+          "OPF_ATOM_S3R": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+          "OPF_T2CAN": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+          "OPF_WS": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+          "OPF_WS_DASH": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f"
         },
         "artifacts": [
           {
             "board": "OPF_ATOM_S3R",
             "filename": "OPF_ATOM_S3R.bin",
-            "sha256": "461eabdfde0dd61e230477661ac612bcf401bcead566a1ec6f3455c41e937204",
-            "size": 2370848,
+            "sha256": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+            "size": 2371216,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_ATOM_S3R.bin",
             "source_filename": "OPF_ATOM_S3R.bin",
             "install": {
@@ -503,8 +507,8 @@
           {
             "board": "OPF_T2CAN",
             "filename": "OPF_T2CAN.bin",
-            "sha256": "aff127be4608783238d992558cbde65aea6d036eeae709891a9789b5cbe1d58d",
-            "size": 2218688,
+            "sha256": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+            "size": 2219024,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_T2CAN.bin",
             "source_filename": "OPF_T2CAN.bin",
             "install": {
@@ -531,8 +535,8 @@
           {
             "board": "OPF_WS",
             "filename": "OPF_WS.bin",
-            "sha256": "7ce245cc64aac3db1e3d0a5cf6e1d44f840191fcfe657ba61a36ea7b7b00764b",
-            "size": 2216832,
+            "sha256": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+            "size": 2217184,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS.bin",
             "source_filename": "OPF_WS.bin",
             "install": {
@@ -559,8 +563,8 @@
           {
             "board": "OPF_WS_DASH",
             "filename": "OPF_WS_DASH.bin",
-            "sha256": "f6b33522960d092bd0183420215bc4aa7d5aac037aff09bf6da0fe4d20cad1f0",
-            "size": 2932416,
+            "sha256": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f",
+            "size": 2932736,
             "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/OPF_WS_DASH.bin",
             "source_filename": "OPF_WS_DASH.bin",
             "install": {
@@ -589,6 +593,141 @@
         "release_notes_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/latest/RELEASE_NOTES.md"
       },
       "versions": [
+        {
+          "folder": "v0.0.4",
+          "semver": "0.0.4",
+          "layout": "canonical",
+          "channel": "version",
+          "boards": [
+            "OPF_ATOM_S3R",
+            "OPF_T2CAN",
+            "OPF_WS",
+            "OPF_WS_DASH"
+          ],
+          "sha256": {
+            "OPF_ATOM_S3R": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+            "OPF_T2CAN": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+            "OPF_WS": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+            "OPF_WS_DASH": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f"
+          },
+          "index_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/index.json",
+          "artifacts": [
+            {
+              "board": "OPF_ATOM_S3R",
+              "filename": "OPF_ATOM_S3R.bin",
+              "sha256": "85a2de362377ce784fc344d2f8d5797a38de6af63aff993b32c0ad79f0dfd246",
+              "size": 2371216,
+              "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/OPF_ATOM_S3R.bin",
+              "source_filename": "OPF_ATOM_S3R.bin",
+              "install": {
+                "bootloader": {
+                  "path": "OPF_ATOM_S3R.bootloader.bin",
+                  "sha256": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+                  "size": 15104,
+                  "offset": "0x0"
+                },
+                "partitions": {
+                  "path": "OPF_ATOM_S3R.partitions.bin",
+                  "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+                  "size": 3072,
+                  "offset": "0x8000"
+                },
+                "boot_app0": {
+                  "path": "OPF_ATOM_S3R.boot_app0.bin",
+                  "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                  "size": 8192,
+                  "offset": "0xe000"
+                }
+              }
+            },
+            {
+              "board": "OPF_T2CAN",
+              "filename": "OPF_T2CAN.bin",
+              "sha256": "7e7248302023b7400b6e3572d4f39d98b6ca5e197f0eb0c647a62d75b6fd2e88",
+              "size": 2219024,
+              "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/OPF_T2CAN.bin",
+              "source_filename": "OPF_T2CAN.bin",
+              "install": {
+                "bootloader": {
+                  "path": "OPF_T2CAN.bootloader.bin",
+                  "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+                  "size": 15104,
+                  "offset": "0x0"
+                },
+                "partitions": {
+                  "path": "OPF_T2CAN.partitions.bin",
+                  "sha256": "334c9553e2799107ed33eb9057f8661c6dd757c662a661edac6c73bb99ae7d5e",
+                  "size": 3072,
+                  "offset": "0x8000"
+                },
+                "boot_app0": {
+                  "path": "OPF_T2CAN.boot_app0.bin",
+                  "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                  "size": 8192,
+                  "offset": "0xe000"
+                }
+              }
+            },
+            {
+              "board": "OPF_WS",
+              "filename": "OPF_WS.bin",
+              "sha256": "48a166739794bf77f589533e1281b6d7bdc4e013e1b7771bfc9214067f3fd0ec",
+              "size": 2217184,
+              "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/OPF_WS.bin",
+              "source_filename": "OPF_WS.bin",
+              "install": {
+                "bootloader": {
+                  "path": "OPF_WS.bootloader.bin",
+                  "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+                  "size": 15104,
+                  "offset": "0x0"
+                },
+                "partitions": {
+                  "path": "OPF_WS.partitions.bin",
+                  "sha256": "334c9553e2799107ed33eb9057f8661c6dd757c662a661edac6c73bb99ae7d5e",
+                  "size": 3072,
+                  "offset": "0x8000"
+                },
+                "boot_app0": {
+                  "path": "OPF_WS.boot_app0.bin",
+                  "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                  "size": 8192,
+                  "offset": "0xe000"
+                }
+              }
+            },
+            {
+              "board": "OPF_WS_DASH",
+              "filename": "OPF_WS_DASH.bin",
+              "sha256": "76c95733ee983fc62c4f89cac7d3183d91d02beefd31dcc4add10cf1a5df719f",
+              "size": 2932736,
+              "url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/OPF_WS_DASH.bin",
+              "source_filename": "OPF_WS_DASH.bin",
+              "install": {
+                "bootloader": {
+                  "path": "OPF_WS_DASH.bootloader.bin",
+                  "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+                  "size": 15104,
+                  "offset": "0x0"
+                },
+                "partitions": {
+                  "path": "OPF_WS_DASH.partitions.bin",
+                  "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce",
+                  "size": 3072,
+                  "offset": "0x8000"
+                },
+                "boot_app0": {
+                  "path": "OPF_WS_DASH.boot_app0.bin",
+                  "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                  "size": 8192,
+                  "offset": "0xe000"
+                }
+              }
+            }
+          ],
+          "release_notes": "# BMS v0.0.4 (0.0.4+VC294)\n\n- Inverter: support for profile 1.0.5, editable static inverter limits saved in NVS and restored at boot, simplified profile selection, collapsed telemetry table and preloaded control values (VC294).\n\n- OPF_WS_DASH: faster screen changes and touch, home screen drawn before the backlight turns on, fewer redundant redraws, frame-synchronized large updates and serialized CH422G access. LCD PV Power shows live generation and never the deye_hv Max PV Power limit. Profile confirmation NVS write moved off the rs485_poll PSRAM stack; active-profile HTTP response keeps its buffer until sent (VC293).\n\n- OPF_WS_DASH: home screen shows PV Power when RS485 inverter control is enabled and live PV telemetry is available, and shows the active Wi-Fi STA or AP IP address instead of battery chemistry (VC292).\n\n- OPF_WS_DASH: restored master_dash active-low CH422G contactor polarity (DO_0 precharge and DO_1 positive). Both outputs initialize HIGH (off) at boot. OPF_WS and OPF_T2CAN are unchanged (VC291).\n\n- Inverter control: Deye standby clears TOU (reg 172-177), sets max export power (reg 143) to 0 and arms the MQTT-loss failsafe lease, for MQTT commands, 15-min schedule slots and every inverter in individual parallel mode. idle, stop and failsafe restore the configured baseline max export (VC290).\n\n- BMS MQTT: optional CBOR v1 on rt, cell_data, temp_data, health, cmd/ack and inverter cmd_ack. Setting bms_telemetry_format json (default) | cbor | both via GET/POST /api/settings and the English MQTT Settings section. The default keeps the original JSON and CSV payloads unchanged; both also publishes CBOR to <topic>/cbor. See docs/CBOR-BMS-TELEMETRY-V1.md (VC289).\n- Inverter MQTT: optional CBOR v1 telemetry like Bridge VC173 and OPF X300RS. Setting telemetry_format json (default) | cbor | both via GET/POST /api/inv/parallel and the English Inverter MQTT client section. json keeps the unchanged JSON on <inv_mqtt_base>/<id>/telemetry, cbor sends raw CBOR v1 there, both sends JSON there and CBOR v1 on <inv_mqtt_base>/<id>/telemetry/cbor. BMS pack MQTT topics and payloads are unchanged (VC288).\n- Inverter control: X300RS parallel inverters like Bridge VC172/VC174/VC175. Settings inverter_count (1..16, default 1) and parallel_control_mode (master default | individual) via GET/POST /api/inv/parallel and the English Inverter MQTT client section. Consecutive Modbus slave IDs are polled and inverter telemetry always carries inverters[] sorted by slave_id. Individual mode splits import/export by SoC with water-filling and an equal-split fallback, and applies self-use and failsafe to every inverter. Persistent 15-min future slots on <base>/<id>/cmd/schedule (and key schedule on cmd) with dispatcher-agent cmd_ack (cmd_id, slot_count, valid_until), stored in NVS across reboots; 15-min import recalc re-dispatches the last import (VC287).\n- Web UI: Inverter limits fields are grouped by meaning like Bridge VC177, with English labels: Max grid import | Max grid export, Max PV power | Max inverter power, Max battery charge | Max battery discharge, Battery capacity | Grid charging allowed (two per row), then Shutdown SoC | Low SoC | Recovery SoC on one row. Field IDs and the limits API are unchanged (VC286).\n- LCD dash: the Settings CONSOLE tab is renamed DETAILS and lists chip and firmware details (board, chip, CPU, firmware, ID, MAC, uptime, reset reason, heap and PSRAM), network and comms (Wi-Fi, IP, RSSI, MQTT, broker, role, link, slaves, inverter) and pack and contactor state; RESET now needs a second tap within 5 s, and OPEN CONTACTORS / CLOSE CONTACTORS (also two-tap) and AUTO control the contactors through the same logic as BLE (VC285).\n- USB serial: new read-only CFG TELEM command returns one CFG telem <json> line with the same live data as GET /slave-data (pack, cells, temperatures, S-Box, contactors, slaves, PSA DTCs), sent with the paced USB writer, for the OPF USB Lite Live Telemetry page; CFG CAPS advertises telem=1 (VC284).\n- LCD dash: full-screen LVGL draw buffer with the LVGL heap in PSRAM (VC265). Tapping the gauge opens the inverter TOU control page (reserve, Import, Export) (VC266), and the combined inverter control page shows telemetry and controls together (VC268). The Settings BATTERY tab keeps only the Type selector (VC270).\n- Web UI: the Settings tab is renamed BMS, with new tab icons (VC272). The Inverter page is in English (VC271) and uses single-page collapsible sections laid out like the BMS tab (VC273, VC274). Inverter Control and Inverter limits are separate sections (VC278). Expanded sections have a content background and card border (VC276), input fields are white like the Bridge (VC277), every file input uses the same Select button (VC279), and the gap below an expanded section matches the collapsed headers (VC280).\n- Module cards show the per-module temperature sensors; PSA V1 75 kWh keeps 27 module cards with 2 temperatures each (VC267, VC269).\n- USB serial configuration: all 88 BMS Web UI settings can be read and written over USB serial (CFG CAPS, CFG KEYS, CFG GET, CFG SET, CFG CLEAR, CFG BEGIN/APPLY), with CFG APPEND for multi-line mqtt_ca certificates, for the OPF USB Lite tablet/phone app (VC238, VC281).\n- USB serial configuration: Ctrl+C (0x03) sent without a newline no longer prefixes the next CFG command, and USB CFG replies are written in 64-byte chunks with bounded pacing and a 4096-byte USB TX buffer, so the long CFG CAPS line and CFG KEYS / CFG GET lists arrive complete on Android USB-OTG hosts (VC283).\n- Feed metadata: BMS/<version>/index.json and BMS/latest/index.json record source.version_code (integer) and source.fw_version (the VERSION string, for example 0.0.4+VC282), so OPF USB Lite shows the VC number (VC282).\n- Build: the opf-dash environment is removed; the catalog boards are OPF_WS, OPF_T2CAN, OPF_ATOM_S3R and OPF_WS_DASH (VC275).\n",
+          "release_notes_url": "https://raw.githubusercontent.com/opelpanfan/OPF-FIRMWARE-FEED/master-grok/BMS/v0.0.4/RELEASE_NOTES.md"
+        },
         {
           "folder": "v0.0.3",
           "semver": "0.0.3",
